@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import { ClerkProvider, Show, UserButton } from "@clerk/nextjs";
+import { ClerkProvider } from "@clerk/nextjs";
 import { Geist, Geist_Mono } from "next/font/google";
-import { Suspense } from "react";
 import "@/styles/globals.css";
 
 const geistSans = Geist({
@@ -30,16 +29,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
-        <ClerkProvider>
-          <Suspense>
-            <Show when="signed-in">
-              <header className="flex h-16 items-center justify-end p-4">
-                <UserButton />
-              </header>
-            </Show>
-          </Suspense>
-          {children}
-        </ClerkProvider>
+        <ClerkProvider>{children}</ClerkProvider>
       </body>
     </html>
   );
