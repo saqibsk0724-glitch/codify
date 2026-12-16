@@ -1,6 +1,7 @@
 import { auth, clerkClient } from "@clerk/nextjs/server";
 import { notFound, redirect } from "next/navigation";
 
+import { Prisma } from "../../../generated/prisma";
 import { db } from "@/server/db";
 
 export default async function SyncUser() {
@@ -17,11 +18,30 @@ export default async function SyncUser() {
     lastName: user.lastName,
   };
 
-  await db.user.upsert({
-    where: { id: userId },
-    update: profile,
-    create: { id: userId, ...profile },
-  });
+  try {
+    await db.user.upsert({
+      where: { id: userId },
+      update: profile,
+      create: { id: userId, ...profile },
+    });
+  } catch (error) {
+    const unreachable =
+      (error instanceof Prisma.PrismaClientInitializationError &&
+        (error.errorCode === "P1001" ||
+          error.message.includes("Can't reach database server"))) ||
+      (error instanceof Prisma.PrismaClientKnownRequestError &&
+        error.code === "P1001");
+    if (!unreachable) throw error;
+
+    return (
+      <main className="m-auto p-6">
+        <p>We couldn’t reach the database to sync your account.</p>
+        <a href="/sync-user" className="underline">
+          Try again
+        </a>
+      </main>
+    );
+  }
 
   redirect("/dashboard");
 }
