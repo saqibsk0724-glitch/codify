@@ -1,5 +1,7 @@
-import { Button } from "@/components/ui/button"
+import { auth } from "@clerk/nextjs/server";
+import { Button } from "@/components/ui/button";
 
-export default async function Home(){
-  return <Button>Click Me</Button>
+export default async function Home() {
+  await auth.protect();
+  return <Button>Click Me</Button>;
 }
