@@ -889,7 +889,6 @@ export namespace Prisma {
     firstName: string | null
     lastName: string | null
     emailAddress: string | null
-    password: string | null
     credits: number | null
   }
 
@@ -901,7 +900,6 @@ export namespace Prisma {
     firstName: string | null
     lastName: string | null
     emailAddress: string | null
-    password: string | null
     credits: number | null
   }
 
@@ -913,7 +911,6 @@ export namespace Prisma {
     firstName: number
     lastName: number
     emailAddress: number
-    password: number
     credits: number
     _all: number
   }
@@ -935,7 +932,6 @@ export namespace Prisma {
     firstName?: true
     lastName?: true
     emailAddress?: true
-    password?: true
     credits?: true
   }
 
@@ -947,7 +943,6 @@ export namespace Prisma {
     firstName?: true
     lastName?: true
     emailAddress?: true
-    password?: true
     credits?: true
   }
 
@@ -959,7 +954,6 @@ export namespace Prisma {
     firstName?: true
     lastName?: true
     emailAddress?: true
-    password?: true
     credits?: true
     _all?: true
   }
@@ -1058,7 +1052,6 @@ export namespace Prisma {
     firstName: string | null
     lastName: string | null
     emailAddress: string
-    password: string
     credits: number
     _count: UserCountAggregateOutputType | null
     _avg: UserAvgAggregateOutputType | null
@@ -1089,7 +1082,6 @@ export namespace Prisma {
     firstName?: boolean
     lastName?: boolean
     emailAddress?: boolean
-    password?: boolean
     credits?: boolean
   }, ExtArgs["result"]["user"]>
 
@@ -1101,7 +1093,6 @@ export namespace Prisma {
     firstName?: boolean
     lastName?: boolean
     emailAddress?: boolean
-    password?: boolean
     credits?: boolean
   }, ExtArgs["result"]["user"]>
 
@@ -1113,7 +1104,6 @@ export namespace Prisma {
     firstName?: boolean
     lastName?: boolean
     emailAddress?: boolean
-    password?: boolean
     credits?: boolean
   }, ExtArgs["result"]["user"]>
 
@@ -1125,11 +1115,10 @@ export namespace Prisma {
     firstName?: boolean
     lastName?: boolean
     emailAddress?: boolean
-    password?: boolean
     credits?: boolean
   }
 
-  export type UserOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "createdAt" | "updatedAt" | "imageUrl" | "firstName" | "lastName" | "emailAddress" | "password" | "credits", ExtArgs["result"]["user"]>
+  export type UserOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "createdAt" | "updatedAt" | "imageUrl" | "firstName" | "lastName" | "emailAddress" | "credits", ExtArgs["result"]["user"]>
 
   export type $UserPayload<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
     name: "User"
@@ -1142,7 +1131,6 @@ export namespace Prisma {
       firstName: string | null
       lastName: string | null
       emailAddress: string
-      password: string
       credits: number
     }, ExtArgs["result"]["user"]>
     composites: {}
@@ -1574,7 +1562,6 @@ export namespace Prisma {
     readonly firstName: FieldRef<"User", 'String'>
     readonly lastName: FieldRef<"User", 'String'>
     readonly emailAddress: FieldRef<"User", 'String'>
-    readonly password: FieldRef<"User", 'String'>
     readonly credits: FieldRef<"User", 'Int'>
   }
     
@@ -1964,7 +1951,6 @@ export namespace Prisma {
     firstName: 'firstName',
     lastName: 'lastName',
     emailAddress: 'emailAddress',
-    password: 'password',
     credits: 'credits'
   };
 
@@ -2070,7 +2056,6 @@ export namespace Prisma {
     firstName?: StringNullableFilter<"User"> | string | null
     lastName?: StringNullableFilter<"User"> | string | null
     emailAddress?: StringFilter<"User"> | string
-    password?: StringFilter<"User"> | string
     credits?: IntFilter<"User"> | number
   }
 
@@ -2082,7 +2067,6 @@ export namespace Prisma {
     firstName?: SortOrderInput | SortOrder
     lastName?: SortOrderInput | SortOrder
     emailAddress?: SortOrder
-    password?: SortOrder
     credits?: SortOrder
   }
 
@@ -2097,7 +2081,6 @@ export namespace Prisma {
     imageUrl?: StringNullableFilter<"User"> | string | null
     firstName?: StringNullableFilter<"User"> | string | null
     lastName?: StringNullableFilter<"User"> | string | null
-    password?: StringFilter<"User"> | string
     credits?: IntFilter<"User"> | number
   }, "id" | "emailAddress">
 
@@ -2109,7 +2092,6 @@ export namespace Prisma {
     firstName?: SortOrderInput | SortOrder
     lastName?: SortOrderInput | SortOrder
     emailAddress?: SortOrder
-    password?: SortOrder
     credits?: SortOrder
     _count?: UserCountOrderByAggregateInput
     _avg?: UserAvgOrderByAggregateInput
@@ -2129,7 +2111,6 @@ export namespace Prisma {
     firstName?: StringNullableWithAggregatesFilter<"User"> | string | null
     lastName?: StringNullableWithAggregatesFilter<"User"> | string | null
     emailAddress?: StringWithAggregatesFilter<"User"> | string
-    password?: StringWithAggregatesFilter<"User"> | string
     credits?: IntWithAggregatesFilter<"User"> | number
   }
 
@@ -2141,7 +2122,6 @@ export namespace Prisma {
     firstName?: string | null
     lastName?: string | null
     emailAddress: string
-    password: string
     credits?: number
   }
 
@@ -2153,7 +2133,6 @@ export namespace Prisma {
     firstName?: string | null
     lastName?: string | null
     emailAddress: string
-    password: string
     credits?: number
   }
 
@@ -2165,7 +2144,6 @@ export namespace Prisma {
     firstName?: NullableStringFieldUpdateOperationsInput | string | null
     lastName?: NullableStringFieldUpdateOperationsInput | string | null
     emailAddress?: StringFieldUpdateOperationsInput | string
-    password?: StringFieldUpdateOperationsInput | string
     credits?: IntFieldUpdateOperationsInput | number
   }
 
@@ -2177,7 +2155,6 @@ export namespace Prisma {
     firstName?: NullableStringFieldUpdateOperationsInput | string | null
     lastName?: NullableStringFieldUpdateOperationsInput | string | null
     emailAddress?: StringFieldUpdateOperationsInput | string
-    password?: StringFieldUpdateOperationsInput | string
     credits?: IntFieldUpdateOperationsInput | number
   }
 
@@ -2189,7 +2166,6 @@ export namespace Prisma {
     firstName?: string | null
     lastName?: string | null
     emailAddress: string
-    password: string
     credits?: number
   }
 
@@ -2201,7 +2177,6 @@ export namespace Prisma {
     firstName?: NullableStringFieldUpdateOperationsInput | string | null
     lastName?: NullableStringFieldUpdateOperationsInput | string | null
     emailAddress?: StringFieldUpdateOperationsInput | string
-    password?: StringFieldUpdateOperationsInput | string
     credits?: IntFieldUpdateOperationsInput | number
   }
 
@@ -2213,7 +2188,6 @@ export namespace Prisma {
     firstName?: NullableStringFieldUpdateOperationsInput | string | null
     lastName?: NullableStringFieldUpdateOperationsInput | string | null
     emailAddress?: StringFieldUpdateOperationsInput | string
-    password?: StringFieldUpdateOperationsInput | string
     credits?: IntFieldUpdateOperationsInput | number
   }
 
@@ -2282,7 +2256,6 @@ export namespace Prisma {
     firstName?: SortOrder
     lastName?: SortOrder
     emailAddress?: SortOrder
-    password?: SortOrder
     credits?: SortOrder
   }
 
@@ -2298,7 +2271,6 @@ export namespace Prisma {
     firstName?: SortOrder
     lastName?: SortOrder
     emailAddress?: SortOrder
-    password?: SortOrder
     credits?: SortOrder
   }
 
@@ -2310,7 +2282,6 @@ export namespace Prisma {
     firstName?: SortOrder
     lastName?: SortOrder
     emailAddress?: SortOrder
-    password?: SortOrder
     credits?: SortOrder
   }
 

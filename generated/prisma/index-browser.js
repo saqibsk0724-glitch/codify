@@ -129,7 +129,6 @@ exports.Prisma.UserScalarFieldEnum = {
   firstName: 'firstName',
   lastName: 'lastName',
   emailAddress: 'emailAddress',
-  password: 'password',
   credits: 'credits'
 };
 

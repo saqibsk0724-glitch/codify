@@ -1,11 +1,7 @@
-import React from "react";
+import { auth } from "@clerk/nextjs/server";
 
-const SycnUser = async() => {
-    
-    return (
-        <div>SyncUser</div>
-    )
+export default async function SyncUser() {
+  await auth.protect();
+
+  return <div>SyncUser</div>;
 }
-
-
-export default SycnUser
